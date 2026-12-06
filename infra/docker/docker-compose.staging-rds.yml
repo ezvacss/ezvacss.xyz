@@ -61,7 +61,7 @@ services:
       - /var/run/docker.sock:/var/run/docker.sock
 
   cert-init:
-    image: alpine/openssl:3.5.9
+    image: alpine/openssl:3.5.10
     restart: "no"
     volumes:
       - certs_data:/etc/haproxy/certs

@@ -1,2 +1,2 @@
 ansible-core==2.22.1
-boto3[crt]==1.44.20
+boto3[crt]==1.44.21
